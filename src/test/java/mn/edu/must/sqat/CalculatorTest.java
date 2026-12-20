@@ -71,4 +71,14 @@ class CalculatorTest {
         assertEquals(-7, calc.divide(7, -1));
         assertEquals(7, calc.divide(7, 1));
     }
+
+    @Test
+    void multiplyTwoNegativesReturnsPositive() {
+        assertEquals(12, calc.multiply(-3, -4));
+    }
+
+    @Test
+    void divideZeroByNonzeroReturnsZero() {
+        assertEquals(0, calc.divide(0, 5));
+    }
 }
