@@ -81,4 +81,19 @@ class CalculatorTest {
     void divideZeroByNonzeroReturnsZero() {
         assertEquals(0, calc.divide(0, 5));
     }
+
+    @Test
+    void percentOfPreservesFraction() {
+        assertEquals(12.5, calc.percentOf(1, 8), 1e-9);
+    }
+
+    @Test
+    void percentOfZeroBaseReturnsZero() {
+        assertEquals(0.0, calc.percentOf(9, 0), 1e-9);
+    }
+
+    @Test
+    void percentOfNegativeAmount() {
+        assertEquals(-25.0, calc.percentOf(-1, 4), 1e-9);
+    }
 }
